@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_regression_lineaire",
+  "source_file": "projet.sas",
+  "source_blob_sha": "63704b2f5bf1c87b69b3b831f29a887e500eebec",
+  "source_commit": "7007093c5c1ad6fd7b1fb58d41470505a8566179",
+  "tier": "real_data",
+  "notes": "Regression and variable selection section from projet.sas: PROC SURVEYSELECT train/valid split (seed=1953, 70%), PROC REG full model, PROC GLMSELECT stepwise AIC selection, reduced PROC REG. Libname replaced with WORK; data inlined as DATALINES (20 rows)."
+}

@@ -1,0 +1,68 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: WORK.data
+Observations:  20
+Variables:     10
+
+Variables (in alphabetical order):
+
+  #  Variable       Type    Len  Format   Label
+---  -------------  ----  -----  -------  -------------
+  1  age             Num      8           age
+  2  bmi             Num      8           bmi
+  3  charges         Num      8           charges
+  4  children        Num      8           children
+  5  region         Char    200           region
+  6  region_Recode   Num      8  BEST12.  region_Recode
+  7  sex            Char    200           sex
+  8  sex_Recode      Num      8  BEST12.  sex_Recode
+  9  smoker         Char    200           smoker
+ 10  smoker_Recode   Num      8  BEST12.  smoker_Recode
+
+-------------------------------------------------------------------------------
+
+                                               Vérification des recodages                                               
+
+                                                  The MEANS Procedure
+
+ Variable             N           Mean        Std Dev        Minimum        Maximum
+ ----------------------------------------------------------------------------------
+ sex_Recode          20      0.6000000      0.5026247      0.0000000      1.0000000
+ smoker_Recode       20      0.2000000      0.4103913      0.0000000      1.0000000
+ region_Recode       20      1.3500000      1.0894228      0.0000000      3.0000000
+ ----------------------------------------------------------------------------------
+
+                                               Vérification des recodages                                               
+
+                    The CORR Procedure
+          7 Variables:    age   bmi   children   charges   sex_Recode   smoker_Recode   region_Recode
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+age                  20     35.70000     14.50989     714.00000    18.00000     62.00000
+bmi                  20     30.62650      5.71002     612.53000    22.70500     42.13000
+children             20      0.60000      0.99472      12.00000     0.00000      3.00000
+charges              20  12452.42448  12115.20468  249048.48968  1725.55230  39611.75770
+sex_Recode           20      0.60000      0.50262      12.00000     0.00000      1.00000
+smoker_Recode        20      0.20000      0.41039       4.00000     0.00000      1.00000
+region_Recode        20      1.35000      1.08942      27.00000     0.00000      3.00000
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+                 age       bmi  children   chargessex_Recodesmoker_Recoderegion_Recode
+--------  --------  --------  --------  --------  --------  --------  --------
+age        1.00000   0.16583  -0.08898   0.31351  -0.55857  -0.04243   0.13019
+              .       0.4847    0.7091    0.1783    0.0105    0.8590    0.5843
+bmi        0.16583   1.00000  -0.02824   0.23610   0.13684   0.20470  -0.42618
+            0.4847      .       0.9059    0.3163    0.5651    0.3866    0.0610
+children  -0.08898  -0.02824   1.00000  -0.34424  -0.02105  -0.30943   0.18456
+            0.7091    0.9059      .       0.1372    0.9298    0.1843    0.4360
+charges    0.31351   0.23610  -0.34424   1.00000  -0.13107   0.75511  -0.19324
+            0.1783    0.3163    0.1372      .       0.5818    0.0001    0.4143
+sex_Recode  -0.55857   0.13684  -0.02105  -0.13107   1.00000  -0.10206  -0.01922
+            0.0105    0.5651    0.9298    0.5818      .       0.6685    0.9359
+smoker_Recode  -0.04243   0.20470  -0.30943   0.75511  -0.10206   1.00000  -0.40025
+            0.8590    0.3866    0.1843    0.0001    0.6685      .       0.0803
+region_Recode   0.13019  -0.42618   0.18456  -0.19324  -0.01922  -0.40025   1.00000
+            0.5843    0.0610    0.4360    0.4143    0.9359    0.0803      .

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_pretraitement",
+  "source_file": "projet.sas",
+  "source_blob_sha": "63704b2f5bf1c87b69b3b831f29a887e500eebec",
+  "source_commit": "7007093c5c1ad6fd7b1fb58d41470505a8566179",
+  "tier": "real_data",
+  "notes": "Preprocessing section from projet.sas: IF-THEN recoding of sex/smoker/region to numeric indicators, PROC CONTENTS verification, PROC CORR correlogram on 7 variables. Absolute libname replaced with WORK; data inlined as DATALINES (20 rows)."
+}

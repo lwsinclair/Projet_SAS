@@ -1,0 +1,50 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA WORK.data
+
+NOTE: Processing inline DATALINES (21 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote WORK.data (20 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA WORK.data
+
+
+NOTE: Read 20 rows from WORK.data.
+NOTE: Wrote WORK.data (20 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINCOMP data=WORK.data
+
+NOTE: Using Python sklearn version 1.9.0
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=2.350156  Proportion=0.3357  Cumulative=0.3357
+NOTE:   Prin2: Eigenvalue=1.624496  Proportion=0.2321  Cumulative=0.5678
+NOTE:   Prin3: Eigenvalue=1.094558  Proportion=0.1564  Cumulative=0.7242
+NOTE:   Prin4: Eigenvalue=0.787970  Proportion=0.1126  Cumulative=0.8367
+NOTE:   Prin5: Eigenvalue=0.732115  Proportion=0.1046  Cumulative=0.9413
+NOTE:   Prin6: Eigenvalue=0.288663  Proportion=0.0412  Cumulative=0.9826
+NOTE:   Prin7: Eigenvalue=0.122042  Proportion=0.0174  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4      Prin5      Prin6      Prin7
+NOTE:   age             0.191285    0.641201    0.274158   -0.319390    0.103818    0.432100    0.421438
+NOTE:   bmi             0.311791   -0.203390    0.692771   -0.298432    0.239409   -0.478719   -0.077051
+NOTE:   children       -0.333229    0.039579    0.462027    0.692862    0.393459    0.196915    0.016738
+NOTE:   charges         0.554073    0.108024   -0.208306    0.087549    0.437054    0.274608   -0.603202
+NOTE:   sex_Recode     -0.132178   -0.633609   -0.092128   -0.345089    0.435970    0.440566    0.263300
+NOTE:   smoker_Recode    0.545611   -0.116889   -0.249523    0.410230    0.139094   -0.241519    0.616780
+NOTE:   region_Recode   -0.364687    0.345158   -0.342486   -0.183930    0.613728   -0.466372    0.050769
+NOTE: Number of Observations: 20
+NOTE: Analysis based on Correlation Matrix
+NOTE: ODS plot written: princomp_scores.spec.json
+NOTE: PROC PRINCOMP ODS Graphics generated.
+NOTE: PROC PRINCOMP completed.
+NOTE: Option TITLE changed to Scores ACP - 2 premières composantes.
+NOTE: PROC PRINT data=WORK.PRINCOMP_SCORES
+
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables

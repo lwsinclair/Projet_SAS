@@ -1,0 +1,79 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: charges                                               
+
+Source                 DF    Sum of Squares      Mean Square   F Value    Pr > F
+---------------  --------  ----------------  ---------------  --------  --------
+Model                   6  1509831229.49383  251638538.24897      3.07    0.0840
+Error                   7   573569468.87674   81938495.55382                    
+Corrected Total        13  2083400698.37058                                     
+
+Root MSE        9051.98849    R-Square            0.7247
+Dependent Mean   12061.76507    Adj R-Sq            0.4887
+Coeff Var         75.04696
+
+                           Parameter Estimates                           
+
+Variable             DF      Estimate  Standard Error   t Value  Pr > |t|
+-------------  --------  ------------  --------------  --------  --------
+Intercept             1  -22573.33791     18465.44388     -1.22    0.2611
+age                   1     507.20756       252.56506      2.01    0.0846
+bmi                   1     329.02501       571.14349      0.58    0.5826
+children              1    -636.29890      3488.97423     -0.18    0.8605
+smoker_recode         1   19181.41466      7499.49094      2.56    0.0377
+sex_recode            1    5654.14453      7901.97315      0.72    0.4974
+region_recode         1    1178.46339      3091.53161      0.38    0.7144
+
+The GLMSELECT Procedure
+
+
+Dependent Variable: CHARGES
+
+
+Number of Observations Used: 14
+
+                                                Stepwise Selection Summary                                                
+
+    Step    Action         Effect  Number Effects In  R-Square  Adj R-Sq       AIC      AICC       BIC       SBC      C(p)
+--------  --------  -------------  -----------------  --------  --------  --------  --------  --------  --------  --------
+       1   Removed       CHILDREN                  5    0.7234    0.5505  257.4630  269.4630  269.3872  261.2974    5.0333
+       2   Removed  REGION_RECODE                  4    0.7181    0.5927  255.7305  263.2305  265.4433  258.9258    3.1690
+       3   Removed            BMI                  3    0.7099    0.6229  254.1272  258.5717  261.6998  256.6835    1.3750
+
+                      Parameter Estimates                      
+
+Parameter          Estimate  Standard Error   t Value  Pr > |t|
+-------------  ------------  --------------  --------  --------
+Intercept      -14560.87879      9021.00820     -1.61    0.1376
+AGE               547.30034       193.03718      2.84    0.0177
+SMOKER_RECODE   20349.59495      5234.01288      3.89    0.0030
+SEX_RECODE       7830.82204      5520.17040      1.42    0.1864
+
+R-Square            0.7099    Adj R-Sq            0.6229
+
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: charges                                               
+
+Source                 DF    Sum of Squares      Mean Square   F Value    Pr > F
+---------------  --------  ----------------  ---------------  --------  --------
+Model                   5  1467879419.98298  293575883.99660      3.82    0.0459
+Error                   8   615521278.38759   76940159.79845                    
+Corrected Total        13  2083400698.37058                                     
+
+Root MSE        8771.55401    R-Square            0.7046
+Dependent Mean   12061.76507    Adj R-Sq            0.5199
+Coeff Var         72.72198
+
+                           Parameter Estimates                           
+
+Variable             DF      Estimate  Standard Error   t Value  Pr > |t|
+-------------  --------  ------------  --------------  --------  --------
+Intercept             1  -19888.54542     17520.07865     -1.14    0.2892
+age                   1     384.65054       179.86280      2.14    0.0649
+bmi                   1     476.53111       516.14097      0.92    0.3829
+children              1   -1754.38862      3022.85198     -0.58    0.5776
+smoker_recode         1   17509.57049      6905.45716      2.54    0.0349
+region_recode         1    2000.29831      2781.33607      0.72    0.4925
+

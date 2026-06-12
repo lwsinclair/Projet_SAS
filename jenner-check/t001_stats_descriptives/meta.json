@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_stats_descriptives",
+  "source_file": "projet.sas",
+  "source_blob_sha": "63704b2f5bf1c87b69b3b831f29a887e500eebec",
+  "source_commit": "7007093c5c1ad6fd7b1fb58d41470505a8566179",
+  "tier": "real_data",
+  "notes": "Descriptive stats section from projet.sas: PROC CONTENTS, PROC MEANS, PROC SUMMARY, macro-based PROC UNIVARIATE and PROC CORR on charges/age/bmi/children. Absolute libname replaced with WORK; insurance data inlined as DATALINES (20 rows)."
+}

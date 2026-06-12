@@ -1,0 +1,130 @@
+                                          Informations sur le jeux de données                                           
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: WORK.data
+Observations:  20
+Variables:     7
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  --------
+  1  age        Num      8          age
+  2  bmi        Num      8          bmi
+  3  charges    Num      8          charges
+  4  children   Num      8          children
+  5  region    Char    200          region
+  6  sex       Char    200          sex
+  7  smoker    Char    200          smoker
+
+-------------------------------------------------------------------------------
+
+                                                   Procedures Moyenne                                                   
+
+                                                  The MEANS Procedure
+
+ Variable        N              Mean           Std Dev          Minimum           Maximum
+ ----------------------------------------------------------------------------------------
+ age            20        35.7000000        14.5098877       18.0000000        62.0000000
+ bmi            20        30.6265000         5.7100180       22.7050000        42.1300000
+ children       20         0.6000000         0.9947229        0.0000000         3.0000000
+ charges        20     12452.4244840     12115.2046779     1725.5523000     39611.7577000
+ ----------------------------------------------------------------------------------------
+
+                                                    Procedure Résumé                                                    
+
+                                                  The MEANS Procedure
+
+ Variable        N              Mean           Std Dev          Minimum           Maximum
+ ----------------------------------------------------------------------------------------
+ age            20        35.7000000        14.5098877       18.0000000        62.0000000
+ bmi            20        30.6265000         5.7100180       22.7050000        42.1300000
+ children       20         0.6000000         0.9947229        0.0000000         3.0000000
+ charges        20     12452.4244840     12115.2046779     1725.5523000     39611.7577000
+ ----------------------------------------------------------------------------------------
+
+                                                    Procedure Résumé                                                    
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  charges
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                    12452.424484    Sum Observations       249048.489680
+Std Deviation           12115.204678    Variance              146778184.388223
+Skewness                    1.175909    Kurtosis                    0.186296
+Uncorrected SS        5890043013.970684    Corrected SS          2788785503.376231
+Coeff Variation            97.291935    Std Error Mean           2709.042122
+
+              Basic Statistical Measures               
+
+Location                Variability                    
+--------  ------------  -------------  ----------------
+Mean      12452.424484  Std Deviation      12115.204678
+Median     7761.047600  Variance       146778184.388223
+Mode       1725.552300  Range              37886.205400
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min       1725.552300
+1%           1725.552300
+5%           1776.197650
+10%          1832.040000
+25% Q1       3238.971200
+50% Median   7761.047600
+75% Q3      19434.697305
+90%         32880.301960
+95%         38224.612350
+99%         39611.757700
+100% Max    39611.757700
+
+            Extreme Observations             
+
+Lowest                 Highest               
+--------  -----------  --------  ------------
+Value     1725.552300  Value     21984.470610
+Value     1826.843000  Value     27808.725100
+Value     1837.237000  Value     28923.136920
+Value     2395.171550  Value     36837.467000
+Value     2721.320800  Value     39611.757700
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         4.596615306  0.000196967
+Sign                       10  0.000001907
+Signed Rank               210  0.000088611
+
+                                                    Procedure Résumé                                                    
+
+                    The CORR Procedure
+                4 Variables:    age   bmi   children   charges
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+age             20     35.70000     14.50989     714.00000    18.00000     62.00000
+bmi             20     30.62650      5.71002     612.53000    22.70500     42.13000
+children        20      0.60000      0.99472      12.00000     0.00000      3.00000
+charges         20  12452.42448  12115.20468  249048.48968  1725.55230  39611.75770
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+                 age       bmi  children   charges
+--------  --------  --------  --------  --------
+age        1.00000   0.16583  -0.08898   0.31351
+              .       0.4847    0.7091    0.1783
+bmi        0.16583   1.00000  -0.02824   0.23610
+            0.4847      .       0.9059    0.3163
+children  -0.08898  -0.02824   1.00000  -0.34424
+            0.7091    0.9059      .       0.1372
+charges    0.31351   0.23610  -0.34424   1.00000
+            0.1783    0.3163    0.1372      .
